@@ -1,0 +1,17 @@
+{
+ "name": "nbs_ndt",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "less than half the error of no registration",
+ "metric": "median relative translation error (lower is better)",
+ "value": 0.0279,
+ "chance": 1.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.01,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:08",
+ "notes": "Normal Distributions Transform (Biber & Strasser 2003; 3D point-to-distribution form of Magnusson 2009): own numpy implementation, voxels 4 / 2 / 1 m coarse to fine, nearest-voxel score, Gauss-Newton with the NDT score as weight; 60 scan pairs, 0.88 within 20 %, median rotation error 0.04 deg, motion 1.7 m median, sequence IMU-velodyne calibration; 36 s CPU; seed 777"
+}
